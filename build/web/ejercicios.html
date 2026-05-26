@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicios – MatemáticasFácil 🧮</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🧮 MatemáticasFácil</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="temas.html">Temas</a></li>
+      <li><a href="ejercicios.html" class="activo">Ejercicios</a></li>
+      <li><a href="acerca.html">Acerca de</a></li>
+    </ul>
+  </nav>
+
+  <section class="pagina-header">
+    <h1>✏️ Ejercicios Interactivos</h1>
+    <p>Responde las preguntas y ve tu puntaje al instante</p>
+  </section>
+
+  <!-- MARCADOR -->
+  <div class="marcador">
+    <div class="marcador-item">
+      <span class="marcador-num" id="puntaje">0</span>
+      <span class="marcador-label">Puntos</span>
+    </div>
+    <div class="marcador-item">
+      <span class="marcador-num" id="correctas">0</span>
+      <span class="marcador-label">Correctas ✅</span>
+    </div>
+    <div class="marcador-item">
+      <span class="marcador-num" id="incorrectas">0</span>
+      <span class="marcador-label">Incorrectas ❌</span>
+    </div>
+  </div>
+
+  <!-- SELECTOR DE TEMA -->
+  <div class="selector-tema">
+    <button class="btn-selector activo" onclick="cambiarTema('todos')">Todos</button>
+    <button class="btn-selector" onclick="cambiarTema('algebra')">🔣 Álgebra</button>
+    <button class="btn-selector" onclick="cambiarTema('fracciones')">🍕 Fracciones</button>
+    <button class="btn-selector" onclick="cambiarTema('geometria')">📐 Geometría</button>
+    <button class="btn-selector" onclick="cambiarTema('potencias')">⚡ Potencias</button>
+  </div>
+
+  <!-- ZONA DE EJERCICIOS -->
+  <section class="ejercicios-zona">
+    <div id="pregunta-contenedor" class="pregunta-card">
+      <div class="pregunta-num" id="pregunta-num">Pregunta 1 de 10</div>
+      <div class="pregunta-tema" id="pregunta-tema">🔣 Álgebra</div>
+      <h2 class="pregunta-texto" id="pregunta-texto">Cargando...</h2>
+
+      <div class="opciones-grid" id="opciones-grid">
+        <!-- Las opciones se generan con JavaScript -->
+      </div>
+
+      <div id="resultado-mensaje" class="resultado-mensaje oculto"></div>
+
+      <button class="btn-siguiente oculto" id="btn-siguiente" onclick="siguientePregunta()">
+        Siguiente Pregunta →
+      </button>
+    </div>
+
+    <!-- PANTALLA DE RESULTADOS -->
+    <div id="pantalla-resultado" class="pantalla-resultado oculto">
+      <div class="resultado-emoji" id="resultado-emoji">🏆</div>
+      <h2 id="resultado-titulo">¡Excelente!</h2>
+      <p id="resultado-descripcion">Respondiste bien todas las preguntas.</p>
+      <div class="resultado-stats">
+        <div class="stat-item">
+          <span id="final-correctas" class="stat-num">0</span>
+          <span class="stat-label">Correctas</span>
+        </div>
+        <div class="stat-item">
+          <span id="final-incorrectas" class="stat-num">0</span>
+          <span class="stat-label">Incorrectas</span>
+        </div>
+        <div class="stat-item">
+          <span id="final-puntaje" class="stat-num">0</span>
+          <span class="stat-label">Puntos</span>
+        </div>
+      </div>
+      <button class="btn-principal" onclick="reiniciarQuiz()">Intentar de Nuevo 🔄</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🧮 MatemáticasFácil — Proyecto Escolar PIA · UANL · Álvaro Obregón</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/ejercicios.js"></script>
+</body>
+</html>

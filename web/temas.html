@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Temas – MatemáticasFácil 🧮</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🧮 MatemáticasFácil</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="temas.html" class="activo">Temas</a></li>
+      <li><a href="ejercicios.html">Ejercicios</a></li>
+      <li><a href="acerca.html">Acerca de</a></li>
+    </ul>
+  </nav>
+
+  <section class="pagina-header">
+    <h1>📚 Temas de Matemáticas</h1>
+    <p>Elige el tema que quieras aprender hoy</p>
+  </section>
+
+  <section class="temas-contenedor">
+
+    <!-- TEMA 1 -->
+    <div class="tema-card" id="algebra">
+      <div class="tema-header naranja">
+        <span class="tema-icono">🔣</span>
+        <h2>Álgebra Básica</h2>
+        <span class="nivel-badge">2° Secundaria</span>
+      </div>
+      <div class="tema-cuerpo">
+        <p>El álgebra usa letras (llamadas <strong>variables</strong>) para representar números que no conocemos.</p>
+        <div class="ejemplo-box">
+          <h4>📌 Ejemplo:</h4>
+          <p>Si <strong>x + 5 = 10</strong>, entonces <strong>x = 5</strong></p>
+          <p>¿Cómo? Le quitamos el 5 a los dos lados: x = 10 - 5</p>
+        </div>
+        <div class="formula-box">
+          <p>Fórmula General de Ecuación Lineal:</p>
+          <div class="formula">ax + b = c → x = (c - b) / a</div>
+        </div>
+        <div class="pasos-lista">
+          <h4>🪜 Pasos para resolver:</h4>
+          <ol>
+            <li>Mueve los números sin "x" al otro lado</li>
+            <li>Lo que cruza el "=" cambia de signo (+/-)</li>
+            <li>Divide entre el número que acompaña a x</li>
+            <li>¡Verifica sustituyendo el resultado!</li>
+          </ol>
+        </div>
+        <a href="ejercicios.html?tema=algebra" class="btn-tema">Practicar Álgebra ✏️</a>
+      </div>
+    </div>
+
+    <!-- TEMA 2 -->
+    <div class="tema-card" id="fracciones">
+      <div class="tema-header verde">
+        <span class="tema-icono">🍕</span>
+        <h2>Fracciones</h2>
+        <span class="nivel-badge">1° Secundaria</span>
+      </div>
+      <div class="tema-cuerpo">
+        <p>Una fracción representa <strong>una parte de un entero</strong>. Piénsala como rebanadas de pizza 🍕</p>
+        <div class="ejemplo-box">
+          <h4>📌 Ejemplo:</h4>
+          <p>Si tienes una pizza de 8 rebanadas y te comes 3: <strong>comiste 3/8</strong></p>
+        </div>
+        <div class="formula-box">
+          <p>Suma de fracciones con igual denominador:</p>
+          <div class="formula">a/c + b/c = (a+b)/c</div>
+        </div>
+        <div class="formula-box">
+          <p>Suma con diferente denominador:</p>
+          <div class="formula">(a×d + b×c) / (b×d)</div>
+        </div>
+        <div class="truco-box">
+          <h4>💡 Truco rápido:</h4>
+          <p>Para multiplicar fracciones: <strong>numerador × numerador</strong> y <strong>denominador × denominador</strong></p>
+          <p>Ejemplo: 2/3 × 4/5 = 8/15</p>
+        </div>
+        <a href="ejercicios.html?tema=fracciones" class="btn-tema">Practicar Fracciones ✏️</a>
+      </div>
+    </div>
+
+    <!-- TEMA 3 -->
+    <div class="tema-card" id="geometria">
+      <div class="tema-header azul">
+        <span class="tema-icono">📐</span>
+        <h2>Geometría</h2>
+        <span class="nivel-badge">1° – 3° Secundaria</span>
+      </div>
+      <div class="tema-cuerpo">
+        <p>La geometría estudia <strong>figuras, ángulos, áreas y perímetros</strong>.</p>
+        <div class="ejemplo-box">
+          <h4>📌 Figuras más comunes:</h4>
+          <div class="figuras-grid">
+            <div class="figura-item">
+              <div class="figura-svg cuadrado"></div>
+              <p><strong>Cuadrado</strong><br/>Área = L²<br/>Perímetro = 4L</p>
+            </div>
+            <div class="figura-item">
+              <div class="figura-svg rectangulo"></div>
+              <p><strong>Rectángulo</strong><br/>Área = b × h<br/>Perímetro = 2(b+h)</p>
+            </div>
+            <div class="figura-item">
+              <div class="figura-svg circulo"></div>
+              <p><strong>Círculo</strong><br/>Área = π × r²<br/>Perímetro = 2πr</p>
+            </div>
+            <div class="figura-item">
+              <div class="figura-svg triangulo"></div>
+              <p><strong>Triángulo</strong><br/>Área = (b × h)/2</p>
+            </div>
+          </div>
+        </div>
+        <a href="ejercicios.html?tema=geometria" class="btn-tema">Practicar Geometría ✏️</a>
+      </div>
+    </div>
+
+    <!-- TEMA 4 -->
+    <div class="tema-card" id="potencias">
+      <div class="tema-header morado">
+        <span class="tema-icono">⚡</span>
+        <h2>Potencias y Raíces</h2>
+        <span class="nivel-badge">2° – 3° Secundaria</span>
+      </div>
+      <div class="tema-cuerpo">
+        <p>Una <strong>potencia</strong> indica cuántas veces se multiplica un número por sí mismo.</p>
+        <div class="ejemplo-box">
+          <h4>📌 Ejemplo:</h4>
+          <p><strong>3⁴ = 3 × 3 × 3 × 3 = 81</strong></p>
+          <p>La raíz cuadrada es lo contrario: <strong>√81 = 9</strong></p>
+        </div>
+        <div class="formula-box">
+          <p>Reglas de potencias:</p>
+          <div class="formula">aⁿ × aᵐ = aⁿ⁺ᵐ</div>
+          <div class="formula">aⁿ ÷ aᵐ = aⁿ⁻ᵐ</div>
+          <div class="formula">(aⁿ)ᵐ = aⁿˣᵐ</div>
+        </div>
+        <a href="ejercicios.html?tema=potencias" class="btn-tema">Practicar Potencias ✏️</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <p>🧮 MatemáticasFácil — Proyecto Escolar PIA · UANL · Álvaro Obregón</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
